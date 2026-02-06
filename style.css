@@ -1,0 +1,158 @@
+:root {
+    --primary-color: #ff6b6b;
+    /* Soft Red/Pink */
+    --secondary-color: #ffe6e6;
+    /* Very Light Pink */
+    --text-color: #444;
+    --font-fancy: 'Dancing Script', cursive;
+    --font-body: Arial, sans-serif;
+}
+
+body {
+    background-color: var(--secondary-color);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: var(--font-body);
+    color: var(--text-color);
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 100 100"><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-size="20" fill="rgba(255, 107, 107, 0.1)">💖</text></svg>');
+    background-size: 100px 100px;
+}
+
+.container {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    max-width: 600px;
+    width: 90%;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    animation: fadeIn 1.5s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* --- Initial Header Styling --- */
+#initial-header h1 {
+    color: var(--primary-color);
+    font-family: var(--font-fancy);
+    font-size: 2.5em;
+    margin-bottom: 0.5em;
+}
+
+#open-letter-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 4em;
+    padding: 10px;
+    transition: transform 0.3s ease;
+}
+
+#open-letter-btn:hover {
+    transform: scale(1.1);
+}
+
+.heart-icon {
+    display: block;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.1);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* --- Love Letter Styling --- */
+#love-letter-main {
+    text-align: left;
+    padding-top: 20px;
+}
+
+.title {
+    color: var(--primary-color);
+    font-family: var(--font-fancy);
+    font-size: 2.2em;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.letter-content {
+    background-color: #f7f7f7;
+    padding: 25px;
+    border-radius: 10px;
+    line-height: 1.8;
+    min-height: 150px;
+    /* Gives space for the text to type */
+}
+
+#typed-message {
+    font-family: var(--font-body);
+    font-size: 1.1em;
+    margin: 0;
+    white-space: pre-wrap;
+    /* Preserve line breaks */
+}
+
+.signature {
+    margin-top: 30px;
+    text-align: right;
+    font-family: var(--font-fancy);
+    font-size: 1.5em;
+    color: var(--primary-color);
+}
+
+.interaction-prompt {
+    margin-top: 20px;
+    font-size: 0.8em;
+    color: #888;
+}
+
+/* Utility Class */
+.hidden {
+    display: none !important;
+}
+
+/* --- Typewriter Effect Cursor (optional but cool) --- */
+.typewriter-cursor {
+    display: inline-block;
+    width: 2px;
+    height: 1.2em;
+    background-color: var(--text-color);
+    animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+}

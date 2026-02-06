@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💌 For Riya Jaiswal 💖</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+        <header id="initial-header">
+            <h1>A Special Message for Riya Jaiswal</h1>
+            <p>Ready to open it? Click the heart below!</p>
+            <button id="open-letter-btn">
+                <span class="heart-icon">❤️</span>
+            </button>
+        </header>
+
+        <main id="love-letter-main" class="hidden">
+            <h2 class="title">My Dearest Riya,</h2>
+            <div class="letter-content">
+                <p id="typed-message"></p>
+                <div class="signature">
+                    <p>- Your Secret Admirer</p>
+                </div>
+            </div>
+
+            <div class="interaction-prompt">
+                <p>Click anywhere to stop the music and read quietly, or let it play!</p>
+            </div>
+        </main>
+    </div>
+
+    <audio id="background-music" loop>
+        <source src="music.mp3" type="audio/mp3">
+        Your browser does not support the audio element.
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
